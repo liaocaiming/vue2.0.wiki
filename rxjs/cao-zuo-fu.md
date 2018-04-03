@@ -32,5 +32,11 @@ input.debounceTime(200)
 input.take(3)
 ```
 
+###### takeUntil: 直到其他 observable 触发事件才停止事件流
+
+```
+var btn = Rx.Observable.fromEevnt(document.querySelector('button'), 'click')
+```
+
 
 
