@@ -2,7 +2,7 @@
 
 ## Build Setup
 
-``` bash
+```bash
 # install dependencies
 npm install
 
@@ -16,3 +16,6 @@ npm run build
 
 node server
 ```
+
+
+
