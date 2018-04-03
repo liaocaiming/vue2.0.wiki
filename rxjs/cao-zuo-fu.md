@@ -4,7 +4,7 @@
 var input = Rx.Observable.fromEvent(document.querySelector('input'), 'input')
 ```
 
-#### delay: 延迟操作符;
+#### delay: 延迟事件;
 
 ```
 input.delay(200)
