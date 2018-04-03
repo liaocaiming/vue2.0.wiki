@@ -1,4 +1,5 @@
 ### 对于fetch.js的封装
+
 ```
 import 'whatwg-fetch'
 import { baseUrl, shopId } from './env'
@@ -96,5 +97,7 @@ export default (type = 'GET', url = '', data = {}, defaultMode, old, returnFlag,
     })
   })
 }
-
 ```
+
+
+
