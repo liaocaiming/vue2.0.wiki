@@ -36,6 +36,7 @@ input.take(3)
 
 ```
 var btn = Rx.Observable.fromEevnt(document.querySelector('button'), 'click')
+input.takeUntil(btn);
 ```
 
 
