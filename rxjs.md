@@ -1,8 +1,4 @@
-#### rxjs的安装
-
-```
-npm install rxjs
-```
+#### rxjs的安装 npm install rxjs
 
 
 
