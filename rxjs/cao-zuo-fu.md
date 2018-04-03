@@ -9,6 +9,14 @@ var input = Rx.Observable.fromEvent(document.querySelector('input'), 'input')
 ```
 input.delay(200)
      .map(event => event.target.value);
+     .subcrible(value => { console.log(value)})
+```
+
+###### throttleTime: 只能通过一个事件
+
+```
+input.throttleTime(200) // 200ms 只做一件事情
+     
 ```
 
 
