@@ -20,5 +20,17 @@ input.throttleTime(200) // 200ms 只做一件事情
      .subscrible(value => { console.log(value)})
 ```
 
+###### debounceTime: 停止输入后200ms方能通过最新的那个事件;
+
+```
+input.debounceTime(200)
+```
+
+###### take: 在3次事件后停止事件流;
+
+```
+input.take(3)
+```
+
 
 
