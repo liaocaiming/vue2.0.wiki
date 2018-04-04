@@ -1,4 +1,4 @@
-###### web worker的使用;
+###### web worker的使用; 线程与主线程之间用postMessage 和 onmessage 进行数据交换;
 
 ```
 var worker = new Worker('index.js');
