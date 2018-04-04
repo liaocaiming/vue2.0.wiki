@@ -2,11 +2,11 @@
 
 ```
 var worker = new Worker('index.js');
-        worker.addEventListener('message', function (e) {
-            console.log(e.data)
-        })
+worker.addEventListener('message', function (e) {
+   console.log(e.data)
+})
 
-        worker.postMessage(111)
+worker.postMessage(111)
 ```
 
 
