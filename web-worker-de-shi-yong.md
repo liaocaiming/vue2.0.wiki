@@ -9,8 +9,8 @@ worker.addEventListener('message', function (e) {
 worker.postMessage(111)
 
 
-// index.js
 
+// index.js
 var i = 0;
 
 function timedCount() {
