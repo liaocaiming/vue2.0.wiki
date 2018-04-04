@@ -3,7 +3,7 @@
 ```
 var worker = new Worker('index.js');
 worker.addEventListener('message', function (e) {
-   console.log(e.data)
+   console.log(e.data) // 1, 2, 3, 4 ...
 })
 
 worker.postMessage(111)
@@ -22,7 +22,7 @@ function timedCount() {
 timedCount();
 
 onmessage = function (e) {
-    console.log(e.data)
+    console.log(e.data) // 111
 }
 ```
 
